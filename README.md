@@ -44,12 +44,6 @@ gcc -Wall -o hangman hangman.c
 
 On Windows (MinGW): `gcc -Wall -o hangman.exe hangman.c` then `hangman.exe`.
 
-## Screenshots
-
-| Main menu | Gameplay | Result |
-|-----------|----------|--------|
-| ![Menu](screenshots/1_main_menu.png) | ![Gameplay](screenshots/4_gameplay.png) | ![Win](screenshots/6_win_result.png) |
-
 ## Repository Structure
 
 ```
